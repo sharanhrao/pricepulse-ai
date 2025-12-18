@@ -1,0 +1,2 @@
+[console_scripts]
+pricepulse = app.cli:main
